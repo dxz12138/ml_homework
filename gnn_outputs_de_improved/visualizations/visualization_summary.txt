@@ -1,0 +1,28 @@
+GNN visualization summary
+=========================
+
+Total nodes: 128
+Countries/regions: 33
+
+Top spillover countries:
+- LU: spillover_index=0.9896, mean_price_change=-57.9619, mean_vulnerability_change=0.460973
+- AT: spillover_index=0.9167, mean_price_change=-21.5762, mean_vulnerability_change=0.284849
+- NL: spillover_index=0.8750, mean_price_change=-20.0194, mean_vulnerability_change=0.219873
+- CH: spillover_index=0.8333, mean_price_change=-15.4233, mean_vulnerability_change=0.131519
+- BE: spillover_index=0.8229, mean_price_change=-4.3152, mean_vulnerability_change=0.182425
+
+Model metrics:
+- pretrain_val_auc: 0.9097744360902256
+- pretrain_val_ap: 0.8922902494331065
+- pretrain_test_auc: 1.0
+- pretrain_test_ap: 1.0
+- pretrain_epoch: 360
+- pretrain_loss: 0.004420486278831959
+- finetune_val_auc: 0.9500000000000001
+- finetune_val_ap: 0.7999999999999999
+- finetune_test_auc: 0.8952380952380953
+- finetune_test_ap: 0.6885281385281385
+- finetune_epoch: 160
+- finetune_loss: 0.02021443285048008
+
+Generated figures are saved in this folder as PNG files.

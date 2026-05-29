@@ -1,0 +1,14 @@
+{
+  "pretrain_val_auc": 0.9097744360902256,
+  "pretrain_val_ap": 0.8922902494331065,
+  "pretrain_test_auc": 1.0,
+  "pretrain_test_ap": 1.0,
+  "pretrain_epoch": 360,
+  "pretrain_loss": 0.004420486278831959,
+  "finetune_val_auc": 0.9500000000000001,
+  "finetune_val_ap": 0.7999999999999999,
+  "finetune_test_auc": 0.8952380952380953,
+  "finetune_test_ap": 0.6885281385281385,
+  "finetune_epoch": 160,
+  "finetune_loss": 0.02021443285048008
+}
